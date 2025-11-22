@@ -1,80 +1,52 @@
-# Academic Project Page Template
+# LoKI Project Page
 
-> **Update (September 2025)**: This template has been modernized with better design, SEO, and mobile support. For the original version, see the [original-version branch](https://github.com/eliahuhorwitz/Academic-project-page-template/tree/original-version).
+Official project page for **LoKI: Low-damage Knowledge Implanting of Large Language Models**
 
-A clean, responsive template for academic project pages.
+## About
 
+This repository contains the project page for our AAAI 2026 paper on parameter-efficient fine-tuning of large language models.
 
-Example project pages built using this template are:
-- https://horwitz.ai/probex
-- https://vision.huji.ac.il/probegen
-- https://horwitz.ai/mother
-- https://horwitz.ai/spectral_detuning
-- https://vision.huji.ac.il/ladeda
-- https://vision.huji.ac.il/dsire
-- https://horwitz.ai/podd
-- https://dreamix-video-editing.github.io
-- https://horwitz.ai/conffusion
-- https://horwitz.ai/3d_ads/
-- https://vision.huji.ac.il/ssrl_ad
-- https://vision.huji.ac.il/deepsim
+**Paper**: [arXiv:2505.22120](https://arxiv.org/abs/2505.22120)  
+**Code**: [GitHub Repository](https://github.com/Nexround/LoKI)
 
+## Authors
 
+- Runyu Wang (Nantong University)
+- Peng Ping* (Nantong University)
+- Zhengyu Guo (South China University of Technology)
+- Xiaoye Zhang (China Southern Power Grid Company Limited)
+- Quan Shi (Nantong University)
+- Liting Zhou (Dublin City University)
+- Tianbo Ji (Nantong University)
 
-## Start using the template
-To start using the template click on `Use this Template`.
+*Corresponding author
 
-The template uses html for controlling the content and css for controlling the style. 
-To edit the websites contents edit the `index.html` file. It contains different HTML "building blocks", use whichever ones you need and comment out the rest.  
+## Abstract
 
-**IMPORTANT!** Make sure to replace the `favicon.ico` under `static/images/` with one of your own, otherwise your favicon is going to be a dreambooth image of me.
+Fine-tuning adapts pretrained models for specific tasks but poses the risk of catastrophic forgetting (CF), where critical knowledge from pretraining is overwritten. To address the issue of CF in a general-purpose framework, we propose **Low-damage Knowledge Implanting (LoKI)**, a parameter-efficient fine-tuning (PEFT) technique that utilizes recent mechanistic understanding of how knowledge is stored in transformer architectures.
 
-## What's New
+## Key Features
 
-- Modern, clean design with better mobile support
-- Improved SEO with proper meta tags and structured data
-- Performance improvements (lazy loading, optimized assets)
-- More Works dropdown
-- Copy button for BibTeX citations
-- Better accessibility
+- **Superior CF resistance**: Significantly outperforms state-of-the-art PEFT methods
+- **Parameter efficiency**: Updates only a controlled subset of original parameters
+- **Synergistic design**: Can be combined with existing methods like LoRA
 
-## Components
+## Setup
 
-- Teaser video
-- Image carousel
-- YouTube video embedding
-- Video carousel
-- PDF poster viewer
-- BibTeX citation
+To view the project page locally:
+
+1. Clone the repository
+2. Open `index.html` in a web browser
+3. For hosting on GitHub Pages, enable GitHub Pages in repository settings
 
 ## Customization
 
-The HTML file has TODO comments showing what to replace:
+The page is built using HTML/CSS and can be easily customized by editing `index.html`.
 
-- Paper title, authors, institution, conference
-- Links (arXiv, GitHub, etc.)
-- Abstract and descriptions  
-- Videos, images, and PDFs
-- Related works in the dropdown
-- Meta tags for SEO and social sharing
+## License
 
-### Meta Tags
-The template includes meta tags for better search engine visibility and social media sharing. These appear in the `<head>` section and help with:
-- Google Scholar indexing
-- Social media previews (Twitter, Facebook, LinkedIn)
-- Search engine optimization
-
-Create a 1200x630px social preview image at `static/images/social_preview.png`.
-
-## Tips
-
-- Compress images with [TinyPNG](https://tinypng.com)
-- Use YouTube for large videos (>10MB)  
-- Replace the favicon in `static/images/`
-- Works with GitHub Pages
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
 
 ## Acknowledgments
-Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
 
-## Website License
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+This project page was built using the [Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template).
